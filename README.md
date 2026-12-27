@@ -6,9 +6,9 @@
 
 **Foxmail 极客收件箱风格 · 2G 日包聚合 · 开箱即用免配置 · 自动离线同步与合并通知**
 
-[![Version](https://img.shields.io/badge/Release-v1.2.0-00B4D8?style=flat-square&logo=android&logoColor=white)](https://github.com/chinabestdata)
+[![Version](https://img.shields.io/badge/Release-v1.2.1-00B4D8?style=flat-square&logo=android&logoColor=white)](https://github.com/chinabestdata)
 [![Android](https://img.shields.io/badge/Android-8.0%20~%2015-1677FF?style=flat-square)](https://github.com/chinabestdata)
-[![APK Size](https://img.shields.io/badge/APK%20Size-195%20KB-F59E0B?style=flat-square)](https://github.com/chinabestdata)
+[![APK Size](https://img.shields.io/badge/APK%20Size-205%20KB-F59E0B?style=flat-square)](https://github.com/chinabestdata)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20SDK-10B981?style=flat-square)](https://github.com/chinabestdata)
 [![Author](https://img.shields.io/badge/Author-bestdata-6366F1?style=flat-square&logo=github)](https://github.com/chinabestdata)
 
@@ -25,14 +25,15 @@
 - 🎨 **大气科技感 · 零广告零臃肿**：60fps 通信信号动态粒子背景、顶部无缝融合状态栏三重极光炫光、深浅双主题（深空曜石暗夜 / 冰晶蓝白）、隔行斑马斜切玻璃卡片。
 - 🔥 **聚焦「2G 日包」与 6 大福利聚类**：首页置顶亮琥珀金 **2G 日包** 焦点筛选，进入「全部活动」一键按 **2G 日包 / 话费减 / 话费兑换 / 打卡签到 / 会员权益 / 百元大奖** 分类速查，还支持一键复制整类直达链接。
 - 📡 **多运营商自动兼容**：默认聚焦中国移动活动；当同步内容包含 **联通 / 电信 / 广电** 活动时，标题右侧自动标注对应彩色运营商按钮，点击即可一键筛选。
-- ⏱️ **活动倒计时 & 本地打卡追踪**：每张卡片实时计算 **`还剩 X 天`** 倒计时；详情页支持本地「标记已参与」，每天领过哪些一目了然。
-- ⚡ **极速离线 + Foxmail 风格合并通知**：100% 纯原生 Android Framework（零第三方推送 SDK、零广告埋点），安装包仅 **195 KB**；内置加密云端同步通道，打开即自动检测更新并离线缓存到本地，发现多条新活动合并弹出**单条系统汇总通知**（`收到 N 封新活动线报`），清爽不刷屏。
+- ⏱️ **活动倒计时 & 看过自动沉底排序**：每张卡片实时计算 **`还剩 X 天`** 倒计时；点过「查看详细」「复制网址」或「直达活动」的条目自动标记为已看并沉底排到页面最下方（已看区仍按过期日期新到旧排序），未领新活动始终置顶一目了然；详情页还支持本地「标记已参与」。
+- 🔄 **应用内一键直连 GitHub 升级**：安卓版打开自动静默检查新版本（也可点击顶栏 `版本号` 手动检查），支持应用内带进度条下载并直接覆盖升级，保留全部本地已读/星标/离线数据；iOS 桌面版支持自动无感热更新。
+- ⚡ **极速离线 + Foxmail 风格合并通知**：100% 纯原生 Android Framework（零第三方推送 SDK、零广告埋点），安装包约 **200 KB**；内置加密云端同步通道，打开即自动检测更新并离线缓存到本地，发现多条新活动合并弹出**单条系统汇总通知**（`收到 N 封新活动线报`），清爽不刷屏。
 
 ---
 
 ## 🎬 使用说明演示视频
 
-> 动图预览（高清原版 5 秒翻页演示视频见 [assets/demo_usage.mp4](./assets/demo_usage.mp4)，高清原版视频可前往右侧 Releases 页面直接播放）：
+> 动图预览（高清原版 5 秒翻页演示视频可前往右侧 **Releases** 页面直接观看）：
 
 <div align="center">
   <img src="./assets/demo_usage.gif" alt="中国移动流量 收件箱 使用演示动图" width="92%" />
@@ -96,11 +97,17 @@ APP 采用**开箱即用、零配置**设计，默认内置 5 条精选活动以
 
 ---
 
-## 📦 快速安装
+## 📦 快速安装（安卓 + 苹果 iPhone 双端支持）
 
-1. 前往本仓库 **Releases** 页面下载 **`cmcc-flow-inbox-v1.2.0.apk`**（已 v2 签名，体积仅 **195 KB**）；
+### 🤖 安卓手机（原生 APK）
+1. 前往本仓库右侧 **Releases** 页面下载 **`cmcc-flow-inbox-v1.2.1.apk`**（已 v2 签名，体积仅 **205 KB**，老版本可直接覆盖升级）；
 2. 在安卓手机（Android 8.0 及以上）直接安装，首次打开按系统提示允许「通知权限」；
 3. 无需任何参数配置，打开 APP 或轻点右上角 **`↻ 活动更新`** 即可离线收取最新全部活动线报！
+
+### 🍎 苹果 iPhone（免签永不掉签 · 桌面独立 APP 模式）
+1. 用 iPhone 自带 **Safari 浏览器** 打开专属入口：**https://chinabestdata.github.io/mobile/**
+2. 点击 Safari 底部中间的 **「分享 ⬆」** 按钮 → 下滑选择 **「添加到主屏幕」** → 点击右上角 **「添加」**；
+3. 返回 iPhone 桌面点击蓝色信封图标启动，即享**无地址栏全屏沉浸模式、灵动岛/刘海屏安全适配与断网离线阅读**，且永不掉签！
 
 ---
 
