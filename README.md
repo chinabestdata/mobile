@@ -32,7 +32,7 @@
 
 ## 🎬 使用说明演示视频
 
-> 动图预览（高清原版 5 秒翻页演示视频见 [assets/demo_usage.mp4](./assets/demo_usage.mp4)，可直接拖拽到 GitHub Release 正文中内嵌播放）：
+> 动图预览（高清原版 5 秒翻页演示视频见 [assets/demo_usage.mp4](./assets/demo_usage.mp4)，高清原版视频可前往右侧 Releases 页面直接播放）：
 
 <div align="center">
   <img src="./assets/demo_usage.gif" alt="中国移动流量 收件箱 使用演示动图" width="92%" />
@@ -98,7 +98,7 @@ APP 采用**开箱即用、零配置**设计，默认内置 5 条精选活动以
 
 ## 📦 快速安装
 
-1. 前往本仓库 **Releases** 页面下载 **`中国移动流量收件箱_v1.2.0_公开发布版.apk`**（已 v2 签名，体积仅 **195 KB**）；
+1. 前往本仓库 **Releases** 页面下载 **`cmcc-flow-inbox-v1.2.0.apk`**（已 v2 签名，体积仅 **195 KB**）；
 2. 在安卓手机（Android 8.0 及以上）直接安装，首次打开按系统提示允许「通知权限」；
 3. 无需任何参数配置，打开 APP 或轻点右上角 **`↻ 活动更新`** 即可离线收取最新全部活动线报！
 
