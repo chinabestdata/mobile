@@ -300,19 +300,28 @@
     if (allBtn) allBtn.textContent = "查看全部 " + state.items.length + " 项";
   }
 
+  var CARRIER_LOGOS = {
+    cmcc: '<img class="carrier-logo" src="./logos/cmcc.png" alt="中国移动">',
+    telecom: '<img class="carrier-logo" src="./logos/telecom.png" alt="中国电信">',
+    unicom: '<img class="carrier-logo" src="./logos/unicom.png" alt="中国联通">',
+    broadnet: '<img class="carrier-logo" src="./logos/broadnet.png" alt="中国广电">'
+  };
+
   function buildCarrierBadgesHtml(it) {
     var text = (it.title || "") + " " + (it.summary || "") + " " + (it.real_url || "") + " " + (it.category || "");
     var badges = [];
     if (/联通|10010\.com/i.test(text)) {
-      badges.push('<button type="button" class="carrier-btn carrier-unicom" data-action="carrier" data-carrier="联通">联通</button>');
+      badges.push('<button type="button" class="carrier-btn carrier-unicom" data-action="carrier" data-carrier="联通">' + CARRIER_LOGOS.unicom + '<span>中国联通</span></button>');
     }
     if (/电信|189\.cn/i.test(text)) {
-      badges.push('<button type="button" class="carrier-btn carrier-telecom" data-action="carrier" data-carrier="电信">电信</button>');
+      badges.push('<button type="button" class="carrier-btn carrier-telecom" data-action="carrier" data-carrier="电信">' + CARRIER_LOGOS.telecom + '<span>中国电信</span></button>');
     }
     if (/广电|10099\.com/i.test(text)) {
-      badges.push('<button type="button" class="carrier-btn carrier-broadnet" data-action="carrier" data-carrier="广电">广电</button>');
+      badges.push('<button type="button" class="carrier-btn carrier-broadnet" data-action="carrier" data-carrier="广电">' + CARRIER_LOGOS.broadnet + '<span>中国广电</span></button>');
     }
-    if (badges.length === 0) return "";
+    if (badges.length === 0) {
+      badges.push('<button type="button" class="carrier-btn carrier-cmcc" data-action="carrier" data-carrier="移动">' + CARRIER_LOGOS.cmcc + '<span>中国移动</span></button>');
+    }
     return '<span class="carrier-badges">' + badges.join("") + "</span>";
   }
 
@@ -391,11 +400,13 @@
       var zebraCls = idx % 2 === 0 ? " zebra-odd" : " zebra-even";
       sumParts.push(
         '<article class="sum-card' + zebraCls + (isRead ? " is-read" : "") + '" data-id="' + escapeHtml(it.id) + '">' +
+          '<div class="mail-eyebrow">' +
+            buildCarrierBadgesHtml(it) +
+            formatCountdownBadge(it.deadline) +
+          "</div>" +
           '<div class="sc-head">' +
             '<span class="mail-month">' + escapeHtml(it.display_month || "26年12月") + "</span>" +
             '<div class="sc-title">' + escapeHtml(it.title) + "</div>" +
-            buildCarrierBadgesHtml(it) +
-            formatCountdownBadge(it.deadline) +
           "</div>" +
           (chipsHtml ? '<div class="sc-chips">' + chipsHtml + "</div>" : "") +
           '<div class="sc-desc">' + escapeHtml(it.summary) + "</div>" +
@@ -745,12 +756,14 @@
 
       html.push(
         '<article class="mail-row' + zebraCls + (read ? "" : " unread") + (has2g ? " has-2g" : "") + (selected ? " selected" : "") + '" data-id="' + escapeHtml(it.id) + '">' +
-          '<div class="mail-line1">' +
+          '<div class="mail-eyebrow">' +
             '<span class="unread-dot" aria-hidden="true"></span>' +
-            '<span class="mail-month">' + escapeHtml(m) + "</span>" +
-            '<span class="mail-title" data-action="open">' + escapeHtml(it.title) + "</span>" +
             buildCarrierBadgesHtml(it) +
             '<button type="button" class="star-btn' + (starred ? " starred" : "") + '" data-action="star" title="收藏星标">' + (starred ? "★" : "☆") + "</button>" +
+          "</div>" +
+          '<div class="mail-line1">' +
+            '<span class="mail-month">' + escapeHtml(m) + "</span>" +
+            '<span class="mail-title" data-action="open">' + escapeHtml(it.title) + "</span>" +
           "</div>" +
           '<div class="mail-line2" data-action="open">' + escapeHtml(it.summary) + "</div>" +
           '<div class="mail-meta-row">' +
@@ -765,6 +778,7 @@
           "</div>" +
           '<div class="mail-bottom-actions">' +
             '<button type="button" class="mini-btn copy-btn" data-action="copy">复制网址</button>' +
+            '<button type="button" class="mini-btn fav-btn' + (starred ? " starred" : "") + '" data-action="star">' + (starred ? "★ 已收藏" : "☆ 收藏活动") + "</button>" +
             '<a class="mini-btn go-btn" href="' + escapeHtml(it.real_url) + '" target="_blank" rel="noopener noreferrer" data-action="direct">直达活动 ↗</a>' +
           "</div>" +
         "</article>"
@@ -1135,7 +1149,7 @@
         })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (rel) {
-            var cur = String(CFG.APP_VERSION || "v1.2.1").replace(/^[vV]/, "");
+            var cur = String(CFG.APP_VERSION || "v1.2.2").replace(/^[vV]/, "");
             var latest = rel && rel.tag_name ? String(rel.tag_name).replace(/^[vV]/, "") : cur;
             var a = latest.split("."), b = cur.split(".");
             var newer = false;
@@ -1151,7 +1165,7 @@
             }
           })
           .catch(function () {
-            showToast("当前版本 " + (CFG.APP_VERSION || "v1.2.1") + "（iOS 桌面版支持自动热更新）");
+            showToast("当前版本 " + (CFG.APP_VERSION || "v1.2.2") + "（iOS 桌面版支持自动热更新）");
           });
       });
     });

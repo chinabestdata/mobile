@@ -6,5 +6,5 @@ window.APP_CONFIG = {
   // "https://cmcc-inbox-sync.your-subdomain.workers.dev"
   SYNC_API_BASE: "https://cmcc-sync.chinabestdata.workers.dev",
   AUTO_SYNC_ON_OPEN: true,
-  APP_VERSION: "v1.2.1"
+  APP_VERSION: "v1.2.2"
 };

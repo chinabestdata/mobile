@@ -1,6 +1,6 @@
 /* 中国移动流量 收件箱 · iOS PWA Service Worker（离线秒开 + 增量缓存） */
-const SHELL_CACHE = "cmcc-inbox-shell-v121";
-const DATA_CACHE = "cmcc-inbox-data-v121";
+const SHELL_CACHE = "cmcc-inbox-shell-v122";
+const DATA_CACHE = "cmcc-inbox-data-v122";
 
 const SHELL_FILES = [
   "./",
@@ -11,7 +11,11 @@ const SHELL_FILES = [
   "./manifest.webmanifest",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icons/icon-512.png",
+  "./logos/cmcc.png",
+  "./logos/telecom.png",
+  "./logos/unicom.png",
+  "./logos/broadnet.png"
 ];
 
 self.addEventListener("install", (event) => {

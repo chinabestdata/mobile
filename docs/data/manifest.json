@@ -1,7 +1,7 @@
 {
-  "version": "ce82277d437c833b957eec16cb466806",
-  "updated_at": "2026-12-27 03:52:41",
-  "count": 28,
+  "version": "a58507365b696cbdd99f407e7c599c93",
+  "updated_at": "2026-12-30 13:57:49",
+  "count": 29,
   "items": [
     {
       "id": "26-12-七日打卡分百万.html",
@@ -17,7 +17,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "2cd7105baf9c13e9a9ffae9757dfb985",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 25401,
       "asset": "p01.html"
     },
@@ -35,7 +35,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "8601ec71b86e590c8b429a4753e1ff1c",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 24645,
       "asset": "p02.html"
     },
@@ -53,7 +53,7 @@
       "category": "流量",
       "deadline": "2026-12-31",
       "hash": "560d5755a51650ac076de56d41b63485",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 24159,
       "asset": "p03.html"
     },
@@ -71,7 +71,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "a6030c0012a976f2b9d4e049d5a78989",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 26272,
       "asset": "p04.html"
     },
@@ -89,7 +89,7 @@
       "category": "流量",
       "deadline": "2026-12-31",
       "hash": "bb22806b372fcd9963fa44cf46091ed8",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 24324,
       "asset": "p05.html"
     },
@@ -107,7 +107,7 @@
       "category": "话费",
       "deadline": "2026-12-31",
       "hash": "aab375ec57285dc6064b01a17150d5c8",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 25041,
       "asset": "p06.html"
     },
@@ -125,7 +125,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "a31cf9c8b2d7e24c91d7770a4c677b4e",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 24909,
       "asset": "p07.html"
     },
@@ -143,7 +143,7 @@
       "category": "话费",
       "deadline": "2026-12-31",
       "hash": "cfa5f42e9d7651e339b5316f8c205d8f",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 25710,
       "asset": "p08.html"
     },
@@ -161,7 +161,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "a22b37c5bd957c1c049c7dbaafcdd74b",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 25088,
       "asset": "p09.html"
     },
@@ -179,7 +179,7 @@
       "category": "权益",
       "deadline": "2026-12-31",
       "hash": "abf92c6c0e6757d6a2b2241f26bf84e7",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 25268,
       "asset": "p10.html"
     },
@@ -197,7 +197,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "b11e13a54158ccce03b700f1f5a7a2d2",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 25470,
       "asset": "p11.html"
     },
@@ -215,7 +215,7 @@
       "category": "话费",
       "deadline": "2026-12-31",
       "hash": "37bc54be3743c53af4aaff3c07c35d36",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 24301,
       "asset": "p12.html"
     },
@@ -233,7 +233,7 @@
       "category": "流量/权益",
       "deadline": "2026-12-31",
       "hash": "5f4c27bd9fba61f7c75eb0a5d98dc9f4",
-      "mtime": 1798365161,
+      "mtime": 1798660668,
       "size": 25159,
       "asset": "p13.html"
     },
@@ -251,7 +251,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "388a7bb859e0c8a55a53983153d3116b",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24932,
       "asset": "p14.html"
     },
@@ -269,7 +269,7 @@
       "category": "话费",
       "deadline": "2026-12-31",
       "hash": "a6159dd30ad9354247918ef456161d19",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24969,
       "asset": "p15.html"
     },
@@ -287,7 +287,7 @@
       "category": "流量/权益",
       "deadline": "2026-12-31",
       "hash": "a1e714485f5f8206ef3a2c36b6f618ac",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24403,
       "asset": "p16.html"
     },
@@ -305,7 +305,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "2878d33f14c1c16c2bf274c113218999",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 25399,
       "asset": "p17.html"
     },
@@ -323,7 +323,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "e6e5467220ac2b4a17158dedb97f2208",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 25703,
       "asset": "p18.html"
     },
@@ -341,7 +341,7 @@
       "category": "话费",
       "deadline": "2026-12-31",
       "hash": "6962d18c8f563b6e556235ba0d7956de",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 25161,
       "asset": "p19.html"
     },
@@ -359,7 +359,7 @@
       "category": "话费",
       "deadline": "2026-12-31",
       "hash": "4012a0b69c4f5764ebebcf8b3d7c1e20",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24615,
       "asset": "p20.html"
     },
@@ -377,7 +377,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "6eb3e3c0ef47c854c46014dcd25b8de5",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24845,
       "asset": "p21.html"
     },
@@ -395,7 +395,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "c4f0c5d09447f4266cb738e6822be606",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24972,
       "asset": "p22.html"
     },
@@ -413,7 +413,7 @@
       "category": "话费/权益",
       "deadline": "2026-12-31",
       "hash": "b969878c4c97d0436ac46cb005cb86c0",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24789,
       "asset": "p23.html"
     },
@@ -431,7 +431,7 @@
       "category": "话费/权益",
       "deadline": "2026-12-31",
       "hash": "7c71c3ff5dcd1b793cac97eec6bb5fe1",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24962,
       "asset": "p24.html"
     },
@@ -449,7 +449,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "4261ad098a6a1ef9c779b3053c722eee",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 24902,
       "asset": "p25.html"
     },
@@ -467,7 +467,7 @@
       "category": "话费/流量",
       "deadline": "2026-12-31",
       "hash": "66f6d272343605f153891cc5aa311d9d",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 25152,
       "asset": "p26.html"
     },
@@ -485,7 +485,7 @@
       "category": "中国电信 · 话费",
       "deadline": "2026-12-31",
       "hash": "72040b86fda5e53cd76c9c4ffcf321f7",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 25261,
       "asset": "p27.html"
     },
@@ -503,9 +503,27 @@
       "category": "中国广电 · 流量",
       "deadline": "2026-12-31",
       "hash": "6eaeff3a446364e76d481b4ac1642da3",
-      "mtime": 1798365161,
+      "mtime": 1798660669,
       "size": 25296,
       "asset": "p28.html"
+    },
+    {
+      "id": "26-12-电信1元话费-电信星播客.html",
+      "filename": "26-12-电信1元话费-电信星播客.html",
+      "encoded_filename": "26-12-%E7%94%B5%E4%BF%A11%E5%85%83%E8%AF%9D%E8%B4%B9-%E7%94%B5%E4%BF%A1%E6%98%9F%E6%92%AD%E5%AE%A2.html",
+      "title": "【电信1元话费 电信星播客】",
+      "display_month": "26年12月",
+      "activity_date": "2026-12-30",
+      "seq": 29,
+      "summary": "打开中国电信APP底部「视界」或「看看」→ 找到「电信星播客」直播间 → 点转盘进入抽话费，大概1元话费，黑号赠送谢谢参与。",
+      "real_url": "https://www.189.cn/",
+      "url_status": "verified",
+      "category": "中国电信 · 话费",
+      "deadline": "2026-12-31",
+      "hash": "f81c018650a6aa0a7b4a1c81a8e7a50c",
+      "mtime": 1798660669,
+      "size": 24524,
+      "asset": "p29.html"
     }
   ]
 }

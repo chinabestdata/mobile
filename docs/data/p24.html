@@ -1,735 +1,1448 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN" data-theme="light">
+
 <head>
+
   <meta charset="UTF-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
   <title>【云手机0.1元购天卡 必得话费红包】</title>
+
   <meta name="description" content="即日起至2026年至12月31日，移动用户登录页面0.1元购云手机天卡，可享幸运开福袋，必得话费红包，至高10元话费红包。天卡时长24小时，到期后自动失效，本权益无合约期限，无需承担违约责任。">
+
   <meta name="huodong-date" content="2026-12-01">
+
   <meta name="huodong-month" content="26年12月">
+
   <meta name="huodong-seq" content="24">
+
   <meta name="huodong-url" content="https://cpactiv.buy.139.com/#/dayCardTasteBuy">
+
   <meta name="huodong-summary" content="即日起至2026年至12月31日，移动用户登录页面0.1元购云手机天卡，可享幸运开福袋，必得话费红包，至高10元话费红包。天卡时长24小时，到期后自动失效，本权益无合约期限，无需承担违约责任。">
+
   <meta name="huodong-category" content="话费/权益">
+
   <meta name="huodong-platform" content="中国移动云盘 / 云手机">
+
   <meta name="huodong-deadline" content="2026-12-31">
+
   <meta name="huodong-url-status" content="verified">
+
   <style>
+
     :root {
+
       --bg: #F3F6FB;
+
       --surface: #FFFFFF;
+
       --surface-soft: #F8FAFE;
+
       --border: #E2EAF6;
+
       --text: #0F172A;
+
       --text-sub: #475569;
+
       --text-muted: #7C8BA1;
+
       --accent: #1677FF;
+
       --accent-2: #00B4D8;
+
       --accent-soft: rgba(22, 119, 255, 0.09);
+
       --hero-bg: linear-gradient(135deg, #0B162C 0%, #102A54 55%, #0C3B6E 100%);
+
       --ok: #10B981;
+
       --ok-soft: rgba(16, 185, 129, 0.12);
+
       --warn: #F59E0B;
+
       --warn-soft: rgba(245, 158, 11, 0.14);
+
       --code-bg: #0D1628;
+
       --code-text: #7DD3FC;
+
       --shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+
     }
+
     html[data-theme="dark"] {
+
       --bg: #02050D;
+
       --surface: #071022;
+
       --surface-soft: #0A1730;
+
       --border: #172A4D;
+
       --text: #EEF4FF;
+
       --text-sub: #A5B8D4;
+
       --text-muted: #6C82A6;
+
       --accent: #38BDF8;
+
       --accent-2: #2563EB;
+
       --accent-soft: rgba(56, 189, 248, 0.14);
+
       --hero-bg: linear-gradient(135deg, #030712 0%, #081834 58%, #072447 100%);
+
       --code-bg: #030712;
+
       --code-text: #38BDF8;
+
       --shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+
     }
+
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
     html, body {
+
       margin: 0; padding: 0;
+
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+
       background: var(--bg);
+
       color: var(--text);
+
       line-height: 1.65;
+
       -webkit-font-smoothing: antialiased;
+
     }
+
     .page-wrap {
+
       max-width: 760px;
+
       margin: 0 auto;
+
       padding: 14px 14px 104px;
+
     }
+
     .hero-card {
+
       position: relative;
+
       overflow: hidden;
+
       border-radius: 18px;
+
       background: var(--hero-bg);
+
       color: #F8FAFC;
+
       padding: 20px 18px 18px;
+
       box-shadow: 0 14px 36px rgba(11, 22, 44, 0.24);
+
       border: 1px solid rgba(125, 211, 252, 0.18);
+
     }
+
     .hero-card::before {
+
       content: "";
+
       position: absolute;
+
       inset: 0;
+
       background-image:
+
         linear-gradient(rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+
         linear-gradient(90deg, rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+
       background-size: 24px 24px;
+
       pointer-events: none;
+
     }
+
     .hero-card::after {
+
       content: "";
+
       position: absolute;
+
       top: -60px; right: -40px;
+
       width: 190px; height: 190px;
+
       border-radius: 50%;
+
       background: radial-gradient(circle, rgba(56, 189, 248, 0.32), transparent 70%);
+
       pointer-events: none;
+
     }
+
     .hero-top {
+
       position: relative;
+
       z-index: 1;
+
       display: flex;
+
       flex-wrap: wrap;
+
       align-items: center;
+
       gap: 8px;
+
       margin-bottom: 12px;
+
     }
+
     .pill {
+
       display: inline-flex;
+
       align-items: center;
+
       gap: 5px;
+
       padding: 3px 10px;
+
       border-radius: 999px;
+
       font-size: 12px;
+
       font-weight: 600;
+
       letter-spacing: 0.3px;
+
     }
+
     .pill-date {
+
       background: rgba(56, 189, 248, 0.2);
+
       color: #7DD3FC;
+
       border: 1px solid rgba(125, 211, 252, 0.35);
+
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
     }
+
     .pill-seq {
+
       background: rgba(255, 255, 255, 0.1);
+
       color: #E2E8F0;
+
       border: 1px solid rgba(255, 255, 255, 0.15);
+
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
     }
+
     .pill-cat {
+
       background: rgba(16, 185, 129, 0.2);
+
       color: #6EE7B7;
+
       border: 1px solid rgba(110, 231, 183, 0.3);
+
     }
+
     .pill-countdown {
+
       margin-left: auto;
+
       background: rgba(245, 158, 11, 0.2);
+
       color: #FDE68A;
+
       border: 1px solid rgba(253, 230, 138, 0.3);
+
     }
+
     h1 {
+
       position: relative;
+
       z-index: 1;
+
       margin: 0 0 12px;
+
       font-size: 22px;
+
       line-height: 1.35;
+
       font-weight: 700;
+
       letter-spacing: 0.2px;
+
       color: #FFFFFF;
+
     }
+
     .hero-meta {
+
       position: relative;
+
       z-index: 1;
+
       display: flex;
+
       flex-wrap: wrap;
+
       gap: 12px;
+
       font-size: 12px;
+
       color: rgba(226, 232, 240, 0.82);
+
     }
+
     .hero-meta span {
+
       display: inline-flex;
+
       align-items: center;
+
       gap: 4px;
+
     }
+
     .card {
+
       margin-top: 14px;
+
       background: var(--surface);
+
       border: 1px solid var(--border);
+
       border-radius: 16px;
+
       padding: 16px;
+
       box-shadow: var(--shadow);
+
     }
+
     .section-head {
+
       display: flex;
+
       align-items: center;
+
       justify-content: space-between;
+
       margin-bottom: 12px;
+
     }
+
     .section-title {
+
       display: inline-flex;
+
       align-items: center;
+
       gap: 8px;
+
       font-size: 14px;
+
       font-weight: 700;
+
       color: var(--text);
+
       letter-spacing: 0.3px;
+
     }
+
     .section-title::before {
+
       content: "";
+
       width: 4px;
+
       height: 15px;
+
       border-radius: 3px;
+
       background: linear-gradient(180deg, var(--accent), var(--accent-2));
+
     }
+
     .reward-strip {
+
       display: flex;
+
       flex-wrap: wrap;
+
       gap: 8px;
+
     }
+
     .reward-chip {
+
       display: inline-flex;
+
       align-items: center;
+
       gap: 6px;
+
       padding: 6px 11px;
+
       border-radius: 10px;
+
       background: var(--accent-soft);
+
       color: var(--accent);
+
       font-size: 13px;
+
       font-weight: 600;
+
       border: 1px solid rgba(22, 119, 255, 0.16);
+
     }
+
     .reward-chip .dot {
+
       width: 6px; height: 6px; border-radius: 50%;
+
       background: var(--accent);
+
       box-shadow: 0 0 8px var(--accent);
+
     }
+
     .reward-chip.is-2g {
+
       background: linear-gradient(135deg, #FFB020 0%, #EA6C08 100%);
+
       color: #FFFFFF;
+
       border: 1px solid rgba(254, 240, 138, 0.85);
+
       font-weight: 900;
+
       box-shadow: 0 3px 16px rgba(255, 176, 32, 0.56);
+
     }
+
     .reward-chip.is-2g .dot {
+
       background: #FFFFFF;
+
       box-shadow: none;
+
     }
+
     .content-module-body {
+
       font-size: 15px;
+
       color: var(--text);
+
       line-height: 1.82;
+
       background: var(--surface-soft);
+
       border: 1px solid var(--border);
+
       border-radius: 12px;
+
       padding: 14px 15px;
+
     }
+
     .hl-money {
+
       color: #E11D48;
+
       background: rgba(225, 29, 72, 0.09);
+
       padding: 1px 5px;
+
       border-radius: 5px;
+
       font-weight: 700;
+
     }
+
     html[data-theme="dark"] .hl-money {
+
       color: #FB7185;
+
       background: rgba(251, 113, 133, 0.16);
+
     }
+
     .hl-data {
+
       color: #0284C7;
+
       background: rgba(2, 132, 199, 0.1);
+
       padding: 1px 5px;
+
       border-radius: 5px;
+
       font-weight: 700;
+
     }
+
     html[data-theme="dark"] .hl-data {
+
       color: #38BDF8;
+
       background: rgba(56, 189, 248, 0.16);
+
     }
+
     .hl-date {
+
       color: #059669;
+
       font-weight: 600;
+
     }
+
     html[data-theme="dark"] .hl-date {
+
       color: #34D399;
+
     }
+
     .checkin-row {
+
       margin-top: 12px;
+
       display: flex;
+
       align-items: center;
+
       justify-content: space-between;
+
       gap: 10px;
+
       padding: 10px 12px;
+
       border-radius: 12px;
+
       background: var(--surface-soft);
+
       border: 1px dashed var(--border);
+
     }
+
     .checkin-info {
+
       font-size: 13px;
+
       color: var(--text-sub);
+
     }
+
     .checkin-btn {
+
       border: none;
+
       outline: none;
+
       cursor: pointer;
+
       padding: 7px 14px;
+
       border-radius: 999px;
+
       font-size: 12.5px;
+
       font-weight: 600;
+
       background: var(--accent-soft);
+
       color: var(--accent);
+
       transition: all 0.18s ease;
+
     }
+
     .checkin-btn.done {
+
       background: var(--ok-soft);
+
       color: var(--ok);
+
     }
+
     .url-status {
+
       font-size: 11.5px;
+
       font-weight: 600;
+
       padding: 3px 9px;
+
       border-radius: 999px;
+
     }
+
     .status-ok { background: var(--ok-soft); color: var(--ok); }
+
     .status-warn { background: var(--warn-soft); color: var(--warn); }
+
     .url-terminal {
+
       background: var(--code-bg);
+
       color: var(--code-text);
+
       border-radius: 12px;
+
       padding: 12px 13px;
+
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
       font-size: 12.5px;
+
       line-height: 1.55;
+
       word-break: break-all;
+
       border: 1px solid rgba(56, 189, 248, 0.22);
+
       position: relative;
+
     }
+
     .url-direct-a {
+
       color: var(--code-text);
+
       text-decoration: none;
+
       display: block;
+
     }
+
     .url-direct-a:hover {
+
       text-decoration: underline;
+
     }
+
     .url-host-bar {
+
       display: flex;
+
       align-items: center;
+
       justify-content: space-between;
+
       font-size: 11.5px;
+
       color: #94A3B8;
+
       margin-bottom: 6px;
+
       padding-bottom: 6px;
+
       border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+
     }
+
     .param-grid {
+
       margin-top: 10px;
+
       display: grid;
+
       grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+
       gap: 8px;
+
     }
+
     .param-item {
+
       background: var(--surface-soft);
+
       border: 1px solid var(--border);
+
       border-radius: 9px;
+
       padding: 7px 10px;
+
       display: flex;
+
       flex-direction: column;
+
       gap: 2px;
+
     }
+
     .param-item .pk {
+
       font-size: 11px;
+
       color: var(--text-muted);
+
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
     }
+
     .param-item .pv {
+
       font-size: 12px;
+
       color: var(--text);
+
       font-weight: 600;
+
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
       word-break: break-all;
+
     }
+
     .step-list {
+
       list-style: none;
+
       margin: 0; padding: 0;
+
       display: flex;
+
       flex-direction: column;
+
       gap: 10px;
+
     }
+
     .step-item {
+
       display: flex;
+
       align-items: flex-start;
+
       gap: 11px;
+
       padding: 10px 12px;
+
       border-radius: 12px;
+
       background: var(--surface-soft);
+
       border: 1px solid var(--border);
+
     }
+
     .step-num {
+
       flex-shrink: 0;
+
       width: 28px; height: 28px;
+
       border-radius: 8px;
+
       background: var(--accent-soft);
+
       color: var(--accent);
+
       font-weight: 700;
+
       font-size: 12px;
+
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
       display: flex;
+
       align-items: center;
+
       justify-content: center;
+
     }
+
     .step-title {
+
       font-size: 13.5px;
+
       font-weight: 700;
+
       color: var(--text);
+
       margin-bottom: 2px;
+
     }
+
     .step-desc {
+
       font-size: 13px;
+
       color: var(--text-sub);
+
       line-height: 1.55;
+
     }
+
     .meta-footer {
+
       margin-top: 14px;
+
       text-align: center;
+
       font-size: 11.5px;
+
       color: var(--text-muted);
+
     }
+
     .action-dock {
+
       position: fixed;
+
       left: 0; right: 0; bottom: 0;
+
       z-index: 30;
+
       background: rgba(255, 255, 255, 0.92);
+
       backdrop-filter: blur(14px);
+
       -webkit-backdrop-filter: blur(14px);
+
       border-top: 1px solid var(--border);
+
       padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+
     }
+
     html[data-theme="dark"] .action-dock {
+
       background: rgba(3, 7, 18, 0.95);
+
     }
+
     .dock-inner {
+
       max-width: 760px;
+
       margin: 0 auto;
+
       display: flex;
+
       gap: 10px;
+
     }
+
     .btn {
+
       border: none;
+
       outline: none;
+
       cursor: pointer;
+
       border-radius: 12px;
+
       font-size: 14px;
+
       font-weight: 700;
+
       height: 44px;
+
       display: inline-flex;
+
       align-items: center;
+
       justify-content: center;
+
       gap: 6px;
+
       text-decoration: none;
+
       transition: transform 0.12s ease, opacity 0.15s ease;
+
     }
+
     .btn:active { transform: scale(0.97); }
+
     .btn-copy,
+
     .btn-go {
+
       background: rgba(56, 189, 248, 0.25);
+
       color: #BAE6FD;
+
       border: 1px solid rgba(56, 189, 248, 0.52);
+
       box-shadow: inset 0 1px 0 rgba(186, 230, 253, 0.16);
+
     }
+
     .btn-copy { flex: 1.05; }
+
     .btn-go { flex: 1.35; }
+
     html[data-theme="light"] .btn-copy,
+
     html[data-theme="light"] .btn-go {
+
       background: rgba(22, 119, 255, 0.17);
+
       color: #0958D9;
+
       border: 1px solid rgba(22, 119, 255, 0.4);
+
       box-shadow: none;
+
     }
+
     .btn-share {
+
       width: 48px;
+
       flex-shrink: 0;
+
       background: var(--surface-soft);
+
       color: var(--text-sub);
+
       border: 1px solid var(--border);
+
     }
+
     .toast {
+
       position: fixed;
+
       left: 50%;
+
       bottom: 78px;
+
       transform: translateX(-50%) translateY(16px);
+
       background: rgba(15, 23, 42, 0.92);
+
       color: #FFFFFF;
+
       padding: 9px 18px;
+
       border-radius: 999px;
+
       font-size: 13px;
+
       font-weight: 600;
+
       opacity: 0;
+
       pointer-events: none;
+
       transition: all 0.22s ease;
+
       z-index: 99;
+
       white-space: nowrap;
+
     }
+
     .toast.show {
+
       opacity: 1;
+
       transform: translateX(-50%) translateY(0);
+
     }
+
   </style>
+
 </head>
+
 <body>
+
   <main class="page-wrap">
+
     <header class="hero-card">
+
       <div class="hero-top">
+
         <span class="pill pill-date">26年12月</span>
+
         <span class="pill pill-seq">#24</span>
+
         <span class="pill pill-cat">话费/权益</span>
+
         <span class="pill pill-countdown" id="countdownBadge">有效期至 2026-12-31</span>
+
       </div>
+
       <h1>【云手机0.1元购天卡 必得话费红包】</h1>
+
       <div class="hero-meta">
+
         <span>归档日期：2026-12-01</span>
+
         <span>适用入口：中国移动云盘 / 云手机</span>
+
       </div>
+
     </header>
 
+
+
     <section class="card" aria-label="核心福利速览">
+
       <div class="section-head">
+
         <div class="section-title">核心福利雷达</div>
+
       </div>
+
       <div class="reward-strip"><span class="reward-chip"><i class="dot"></i>至高10元话费红包</span><span class="reward-chip"><i class="dot"></i>0.1元购云手机天卡</span></div>
+
     </section>
+
+
 
     <section class="card content-module" aria-label="活动内容模块">
+
       <div class="section-head">
+
         <div class="section-title">活动详细说明</div>
+
       </div>
+
       <div class="content-module-body">即日起至<span class="hl-date">2026年至12月31日</span>，移动用户登录页面<span class="hl-money">0.1元</span>购云手机天卡，可享幸运开福袋，必得话费红包，至高<span class="hl-money">10元</span>话费红包。天卡时长24小时，到期后自动失效，本权益无合约期限，无需承担违约责任。</div>
+
       <div class="checkin-row">
+
         <div class="checkin-info" id="checkinStatus">本地参与状态：尚未打卡标记</div>
+
         <button type="button" class="checkin-btn" id="checkinBtn">标记已参与</button>
+
       </div>
+
     </section>
+
+
 
     <section class="card" aria-label="活动真实网址">
+
       <div class="section-head">
+
         <div class="section-title">活动直达链接</div>
+
         <span class="url-status status-ok">真实直达链接 · 已校验</span>
+
       </div>
+
       <div class="url-terminal">
+
         <div class="url-host-bar">
+
           <span>直达网址</span>
+
           <span>HTTPS</span>
+
         </div>
+
         <a id="realUrlText" class="url-direct-a" href="https://cpactiv.buy.139.com/#/dayCardTasteBuy" target="_blank" rel="noopener noreferrer">https://cpactiv.buy.139.com/#/dayCardTasteBuy</a>
+
       </div>
+
     </section>
+
+
 
     <section class="card" aria-label="实操指南">
+
       <div class="section-head">
+
         <div class="section-title">实用参与步骤</div>
+
       </div>
+
       <ul class="step-list"><li class="step-item">
+
           <div class="step-num">01</div>
+
           <div class="step-body">
+
             <div class="step-title">一键直达</div>
+
             <div class="step-desc">点击底部「直达活动页面」进入中国移动云盘 / 云手机，或点击「复制真实网址」到微信/浏览器打开。</div>
+
           </div>
+
         </li><li class="step-item">
+
           <div class="step-num">02</div>
+
           <div class="step-body">
+
             <div class="step-title">领取权益</div>
-            <div class="step-desc">登录号码后按页面引导直接领取话费券、流量日/月包或会员权益。</div>
+
+            <div class="step-desc">登录移动号码后按页面引导直接领取话费券、流量日/月包或会员权益。</div>
+
           </div>
+
         </li><li class="step-item">
+
           <div class="step-num">03</div>
+
           <div class="step-body">
+
             <div class="step-title">核销与打卡标记</div>
+
             <div class="step-desc">领取后请注意优惠券有效期（部分立减券仅3日内有效）；完成后可点击下方「标记今日已参与」防止遗漏。</div>
+
           </div>
+
         </li></ul>
+
     </section>
 
+
+
     <footer class="meta-footer">
+
       中国移动流量 收件箱 · 26年12月 活动归档
+
     </footer>
+
   </main>
 
+
+
   <div class="action-dock">
+
     <div class="dock-inner">
+
       <button type="button" class="btn btn-copy" id="copyUrlBtn">复制网址</button>
+
       <a class="btn btn-go" id="openUrlBtn" href="https://cpactiv.buy.139.com/#/dayCardTasteBuy" target="_blank" rel="noopener noreferrer">直达活动页面</a>
+
       <button type="button" class="btn btn-share" id="shareBtn" title="分享活动">↗</button>
+
     </div>
+
   </div>
+
+
 
   <div class="toast" id="toast">已复制</div>
 
+
+
   <script>
+
     (function () {
+
       var REAL_URL = "https://cpactiv.buy.139.com/#/dayCardTasteBuy";
+
       var TITLE = "【云手机0.1元购天卡 必得话费红包】";
+
       var SUMMARY = "即日起至2026年至12月31日，移动用户登录页面0.1元购云手机天卡，可享幸运开福袋，必得话费红包，至高10元话费红包。天卡时长24小时，到期后自动失效，本权益无合约期限，无需承担违约责任。";
+
       var CHECK_KEY = "huodong_checked_26-12-云手机0.1元购天卡-必得话费红包.html";
+
       var DEADLINE = "2026-12-31";
 
+
+
       function applyTheme(t) {
+
         if (t === "dark" || t === "light") {
+
           document.documentElement.setAttribute("data-theme", t);
+
         }
+
       }
+
       try {
+
         var q = new URLSearchParams(location.search);
+
         if (q.get("theme")) applyTheme(q.get("theme"));
+
       } catch (e) {}
+
       window.addEventListener("message", function (ev) {
+
         if (ev && ev.data && ev.data.type === "setTheme") applyTheme(ev.data.theme);
+
       });
+
+
 
       function showToast(msg) {
+
         var el = document.getElementById("toast");
+
         el.textContent = msg;
+
         el.classList.add("show");
+
         clearTimeout(window.__tTimer);
+
         window.__tTimer = setTimeout(function () { el.classList.remove("show"); }, 1900);
+
       }
+
+
 
       // 计算截止倒计时
+
       try {
+
         var parts = DEADLINE.split("-");
+
         if (parts.length === 3) {
+
           var end = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]), 23, 59, 59);
+
           var diffDays = Math.ceil((end.getTime() - Date.now()) / 86400000);
+
           var badge = document.getElementById("countdownBadge");
+
           if (diffDays > 1) badge.textContent = "距截止还剩 " + diffDays + " 天";
+
           else if (diffDays === 1 || diffDays === 0) badge.textContent = "即将截止 · 抓紧参与";
+
           else badge.textContent = "活动已过截止日 (" + DEADLINE + ")";
+
         }
+
       } catch (e) {}
 
+
+
       // 本地打卡状态
+
       var checkinBtn = document.getElementById("checkinBtn");
+
       var checkinStatus = document.getElementById("checkinStatus");
+
       function refreshCheckin() {
+
         try {
+
           var saved = localStorage.getItem(CHECK_KEY);
+
           if (saved) {
+
             checkinStatus.textContent = "已完成参与标记：" + saved;
+
             checkinBtn.textContent = "✓ 已参与";
+
             checkinBtn.classList.add("done");
+
           } else {
+
             checkinStatus.textContent = "本地参与状态：尚未打卡标记";
+
             checkinBtn.textContent = "标记已参与";
+
             checkinBtn.classList.remove("done");
+
           }
+
         } catch (e) {}
+
       }
+
       checkinBtn.addEventListener("click", function () {
+
         try {
+
           if (localStorage.getItem(CHECK_KEY)) {
+
             localStorage.removeItem(CHECK_KEY);
+
             showToast("已取消参与标记");
+
           } else {
+
             var d = new Date();
+
             var ts = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" +
+
               String(d.getDate()).padStart(2, "0") + " " +
+
               String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+
             localStorage.setItem(CHECK_KEY, ts);
+
             showToast("已记录参与时间");
+
           }
+
           refreshCheckin();
+
         } catch (e) {}
+
       });
+
       refreshCheckin();
 
+
+
       // 复制真实网址（兼容安卓原生 Bridge + 普通网页浏览器）
+
       function copyText(text) {
+
         if (window.AndroidBridge && typeof window.AndroidBridge.copyUrl === "function") {
+
           window.AndroidBridge.copyUrl(text);
+
           showToast("已复制活动真实网址");
+
           return;
+
         }
+
         if (window.parent && window.parent !== window) {
+
           try {
+
             window.parent.postMessage({ type: "copyUrl", url: text }, "*");
+
             showToast("已复制活动真实网址");
+
             return;
+
           } catch (e) {}
+
         }
+
         if (navigator.clipboard && navigator.clipboard.writeText) {
+
           navigator.clipboard.writeText(text).then(function () {
+
             showToast("已复制活动真实网址");
+
           }).catch(function () { fallbackCopy(text); });
+
         } else {
+
           fallbackCopy(text);
+
         }
-      }
-      function fallbackCopy(text) {
-        var ta = document.createElement("textarea");
-        ta.value = text;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand("copy"); showToast("已复制活动真实网址"); }
-        catch (e) { showToast("请长按上方网址复制"); }
-        document.body.removeChild(ta);
+
       }
 
-      var copyCodeBtn = document.getElementById("copyCodeBtn");
-      if (copyCodeBtn) {
-        copyCodeBtn.addEventListener("click", function () {
-          var codeVal = this.getAttribute("data-code") || "";
-          if (codeVal) {
-            copyText(codeVal);
-            showToast("已复制口令码：" + codeVal);
-          }
-        });
+      function fallbackCopy(text) {
+
+        var ta = document.createElement("textarea");
+
+        ta.value = text;
+
+        ta.style.position = "fixed";
+
+        ta.style.opacity = "0";
+
+        document.body.appendChild(ta);
+
+        ta.select();
+
+        try { document.execCommand("copy"); showToast("已复制活动真实网址"); }
+
+        catch (e) { showToast("请长按上方网址复制"); }
+
+        document.body.removeChild(ta);
+
       }
+
+
 
       document.getElementById("copyUrlBtn").addEventListener("click", function () {
+
         copyText(REAL_URL);
+
       });
+
+
 
       document.getElementById("openUrlBtn").addEventListener("click", function (ev) {
+
         if (window.AndroidBridge && typeof window.AndroidBridge.openExternalUrl === "function") {
+
           ev.preventDefault();
+
           window.AndroidBridge.openExternalUrl(REAL_URL);
+
         } else if (window.parent && window.parent !== window) {
+
           ev.preventDefault();
+
           window.parent.postMessage({ type: "openUrl", url: REAL_URL }, "*");
+
         }
-      });
-      document.getElementById("realUrlText").addEventListener("click", function (ev) {
-        if (window.AndroidBridge && typeof window.AndroidBridge.openExternalUrl === "function") {
-          ev.preventDefault();
-          window.AndroidBridge.openExternalUrl(REAL_URL);
-        } else if (window.parent && window.parent !== window) {
-          ev.preventDefault();
-          window.parent.postMessage({ type: "openUrl", url: REAL_URL }, "*");
-        }
+
       });
 
-      document.getElementById("shareBtn").addEventListener("click", function () {
-        var shareText = TITLE + "\n" + SUMMARY + "\n直达链接：" + REAL_URL;
-        if (window.AndroidBridge && typeof window.AndroidBridge.shareText === "function") {
-          window.AndroidBridge.shareText(TITLE, shareText);
+      document.getElementById("realUrlText").addEventListener("click", function (ev) {
+
+        if (window.AndroidBridge && typeof window.AndroidBridge.openExternalUrl === "function") {
+
+          ev.preventDefault();
+
+          window.AndroidBridge.openExternalUrl(REAL_URL);
+
         } else if (window.parent && window.parent !== window) {
-          window.parent.postMessage({ type: "shareText", title: TITLE, text: shareText }, "*");
-        } else if (navigator.share) {
-          navigator.share({ title: TITLE, text: SUMMARY, url: REAL_URL }).catch(function () {});
-        } else {
-          copyText(shareText);
+
+          ev.preventDefault();
+
+          window.parent.postMessage({ type: "openUrl", url: REAL_URL }, "*");
+
         }
+
       });
+
+
+
+      document.getElementById("shareBtn").addEventListener("click", function () {
+
+        var shareText = TITLE + "\n" + SUMMARY + "\n直达链接：" + REAL_URL;
+
+        if (window.AndroidBridge && typeof window.AndroidBridge.shareText === "function") {
+
+          window.AndroidBridge.shareText(TITLE, shareText);
+
+        } else if (window.parent && window.parent !== window) {
+
+          window.parent.postMessage({ type: "shareText", title: TITLE, text: shareText }, "*");
+
+        } else if (navigator.share) {
+
+          navigator.share({ title: TITLE, text: SUMMARY, url: REAL_URL }).catch(function () {});
+
+        } else {
+
+          copyText(shareText);
+
+        }
+
+      });
+
     })();
+
   </script>
+
 </body>
+
 </html>
+
