@@ -151,3 +151,4 @@ APP 采用**开箱即用、零配置**设计，默认内置 5 条精选活动以
 
 - 作者：**[bestdata](https://github.com/chinabestdata)**（GitHub：`https://github.com/chinabestdata`）
 - 如果这个小工具帮到你省下了话费、领到了 2G 日包，欢迎点一颗 **⭐ Star** 支持！
+- ![GitHub All Releases](https://img.shields.io/github/downloads/chinabestdata/mobile/total?label=APK%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F&color=brightgreen)
